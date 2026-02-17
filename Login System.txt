@@ -1,3 +1,10 @@
 This is Login System
 
 Hello
+
+----------------------------------------------------
+
+I learn git Clone Command
+
+Method 1 :- git clone https://github.com/SuryaSekharNag/Git-Amend-Command.git
+Method 2 :- git clone https://github.com/SuryaSekharNag/Git-Amend-Command.git .
